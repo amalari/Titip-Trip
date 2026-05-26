@@ -1,0 +1,21 @@
+{
+  "extends": "../../packages/config/tsconfig/base.json",
+  "compilerOptions": {
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "target": "ES2022",
+    "strict": true,
+    "allowJs": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "~/*": ["./app/*"],
+      "@titiptrip/shared": ["../../packages/shared/src"],
+      "@titiptrip/ui": ["../../packages/ui/src"],
+      "@titiptrip/config": ["../../packages/config/tailwind/tailwind.config.js"]
+    }
+  },
+  "include": ["env.d.ts", "**/*.ts", "**/*.tsx"]
+}

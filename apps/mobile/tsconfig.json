@@ -1,0 +1,14 @@
+{
+  "extends": "../../packages/config/tsconfig/base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "react-native",
+    "paths": {
+      "@/*": ["./*"],
+      "@titiptrip/shared": ["../../packages/shared/src"],
+      "@titiptrip/ui": ["../../packages/ui/src"],
+      "@titiptrip/config": ["../../packages/config/tailwind/tailwind.config.js"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"]
+}

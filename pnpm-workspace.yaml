@@ -1,0 +1,10 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+overrides:
+  esbuild: 0.21.5
+allowBuilds:
+  es5-ext: set this to true or false
+  esbuild: true
+minimumReleaseAge: 0
